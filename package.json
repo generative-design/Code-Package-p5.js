@@ -74,6 +74,6 @@
   },
   "optionalDependencies": {
     "@stylistic/eslint-plugin": "^5.10.0",
-    "eslint": "^10.14.0"
+    "eslint": "^10.16.0"
   }
 }
