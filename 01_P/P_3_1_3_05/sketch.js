@@ -34,7 +34,7 @@
  * ctrl                : save png
  *
  * CONTRIBUTED BY
- * [Niels Poldervaart](http://NielsPoldervaart.nl)
+ * [Niels Poldervaart](https://nielspoldervaart.nl)
  * Adapted from P_3_1_3_04
  */
 'use strict';

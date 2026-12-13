@@ -31,7 +31,7 @@
  * s                   : save png
  *
  * CONTRIBUTED BY
- * [Niels Poldervaart](http://NielsPoldervaart.nl)
+ * [Niels Poldervaart](https://nielspoldervaart.nl)
  */
 'use strict';
 
